@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.18
+
+Geführte Bluetooth-Diagnose AA bis AD. AA protokolliert das Zeitfenster einer Connect-Synchronisierung. AB schaltet nach Bestätigung nur den Wecker um 18 Uhr per TTN ohne eigene Sync-Anfrage um. AC öffnet Connect für den Vergleich. AD wertet einen manuell ausgewählten Android-HCI-Mitschnitt lokal aus und erstellt automatisch ein Diagnose-ZIP mit Zeitachse, Kanälen und Antwortzuordnung. Ohne HCI-Datei ist nur eine eingeschränkte TTN-Diagnose möglich. Keine Entkopplung, kein Shizuku. Frühere Einzeltests sind einklappbar.
+
 ## 0.6.17
 
 W, X und Y versuchen zuerst die reguläre Anmeldung auf Kanälen mit deaktivierten Benachrichtigungen (0000). Meldet die Uhr bei der Anmeldung „busy“, stellt TTN die eigene Änderung zurück und versucht nach Bestätigung den nächsten Kanal. Bereits aktive Kanäle (0100) kommen erst nach 15 Sekunden Ruhe infrage. TTN verändert deren Benachrichtigungseinstellungen nicht.
