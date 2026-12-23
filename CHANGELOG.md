@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.11
+
+W und X testen das Ein- und Ausschalten des 18-Uhr-Weckers mit einer zusätzlichen Sync-Anfrage. Y dient zum Vergleich ohne diese Anfrage. Nach Verbindungsende erinnert TTN bis zu 60 Minuten an die Kontrolle auf der Uhr. Die Zeitpunkte der Eingaben und offene Protokollanfragen erscheinen im CSV-Export. Garmin Connect bleibt gekoppelt und wird in diesen Tests von TTN nicht geöffnet. P bis U sind unter „Weitere Tests“ verfügbar.
+
 ## 0.6.10
 
 Test V ist oben in der Garmin-Übersicht sichtbar. Er kann den letzten unveränderten S-Versuch aus dem Protokoll übernehmen oder unabhängig mit eigener Zeitmessung gestartet werden. V erhält eine eigene Messzeile. Kein neuer Upload erforderlich.
