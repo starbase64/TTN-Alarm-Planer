@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.19
+
+AD kann die Zeitmarken einer früheren TTN-AD-ZIP übernehmen und den ursprünglichen Android-Fehlerbericht erneut lokal auswerten. Der Export ergänzt Statistiken zu Bluetooth-Kanälen, möglichen Nachrichtenpaaren 5034/5035 und fehlenden TTN-Uploadbefehlen im HCI-Mitschnitt. Neue Messungen erfassen einen Zeitanker für den Abgleich. Keine zusätzlichen Schreibbefehle an die Uhr. Garmin Connect bleibt gekoppelt, kein Shizuku erforderlich.
+
 ## 0.6.18
 
 Geführte Bluetooth-Diagnose AA bis AD. AA protokolliert das Zeitfenster einer Connect-Synchronisierung. AB schaltet nach Bestätigung nur den Wecker um 18 Uhr per TTN ohne eigene Sync-Anfrage um. AC öffnet Connect für den Vergleich. AD wertet einen manuell ausgewählten Android-HCI-Mitschnitt lokal aus und erstellt automatisch ein Diagnose-ZIP mit Zeitachse, Kanälen und Antwortzuordnung. Ohne HCI-Datei ist nur eine eingeschränkte TTN-Diagnose möglich. Keine Entkopplung, kein Shizuku. Frühere Einzeltests sind einklappbar.
