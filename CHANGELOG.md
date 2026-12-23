@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.29
+
+Unter Garmin lesen AN die Fokusmodi, AO die Schlaf-Einstellungen und AP den Wochenplan aus, soweit die Uhr Werte liefert. AQ vergleicht zwei Messungen derselben Uhr. Zeitangaben sind Hinweise auf Einstellungen und belegen keinen Wecker. TTN ändert keine Wecker oder Fokusoptionen und öffnet Garmin Connect nicht. Kein Shizuku erforderlich.
+
+Für den automatischen ZIP-Export einmal TTN_Apps freigeben. Die Berichte unter TTN_Apps/AlarmPlaner enthalten private Menü-Rohdaten und Weckerzeiten. Bei fehlendem Ordnerzugriff die letzte ZIP manuell speichern.
+
 ## 0.6.28
 
 Reine Lesediagnose für Settings.fit. Unter Garmin zuerst A mit dem Displaydesign „Schlaf“ sichern. Nach bestätigter Sicherung nur das Displaydesign an der Uhr auf Normal zurückstellen und B lesen. Garmin Connect gekoppelt und geschlossen lassen. TTN während des Abrufs sichtbar lassen.
