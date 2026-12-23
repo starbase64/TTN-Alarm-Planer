@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.21
+
+Die automatische Suche zeigt ihren Fortschritt und den aktuell geprüften Bericht. Der Ergebnisdialog und die Statusanzeige im Garmin-Reiter nennen die verwendeten Datenquellen, die Anzahl der Bluetooth-Pakete, die Messphasen und den Speicherort der ZIP. Fehlende Dateien und Unterschiede zwischen TTN-Protokoll und HCI-Auswertung werden getrennt gemeldet.
+
 ## 0.6.20
 
 Nach einmaliger Freigabe durchsucht AD den Ordner TTN_Apps samt Unterordnern nach TTN-Messungen und passenden Android-Fehlerberichten. Berichte mit beliebigem ZIP-Namen können in TTN_Apps/Fehlerberichte abgelegt werden. Ergebnisse landen unter TTN_Apps/AlarmPlaner. Ohne erkannte Garmin-Nachrichten entsteht keine neue ZIP. Die manuelle Dateiauswahl bleibt verfügbar.
