@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.20
+
+Nach einmaliger Freigabe durchsucht AD den Ordner TTN_Apps samt Unterordnern nach TTN-Messungen und passenden Android-Fehlerberichten. Berichte mit beliebigem ZIP-Namen können in TTN_Apps/Fehlerberichte abgelegt werden. Ergebnisse landen unter TTN_Apps/AlarmPlaner. Ohne erkannte Garmin-Nachrichten entsteht keine neue ZIP. Die manuelle Dateiauswahl bleibt verfügbar.
+
 ## 0.6.19
 
 AD kann die Zeitmarken einer früheren TTN-AD-ZIP übernehmen und den ursprünglichen Android-Fehlerbericht erneut lokal auswerten. Der Export ergänzt Statistiken zu Bluetooth-Kanälen, möglichen Nachrichtenpaaren 5034/5035 und fehlenden TTN-Uploadbefehlen im HCI-Mitschnitt. Neue Messungen erfassen einen Zeitanker für den Abgleich. Keine zusätzlichen Schreibbefehle an die Uhr. Garmin Connect bleibt gekoppelt, kein Shizuku erforderlich.
