@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.22
+
+AD ergänzt den lokalen ZIP-Export um sieben Tabellen mit Paketzeiten, Kanalstatistiken, Fehlergründen, Strukturmerkmalen von 5034/5035 und einem Zeitfenster für den Upload. Ältere Messungen ohne Zeitanker erhalten nach Möglichkeit eine gekennzeichnete Schätzung. Die Ergebnisanzeige unterscheidet Fehler im gesamten Bericht von Fehlern während der Messung. Keine zusätzlichen Befehle an die Uhr, kein Shizuku erforderlich.
+
 ## 0.6.21
 
 Die automatische Suche zeigt ihren Fortschritt und den aktuell geprüften Bericht. Der Ergebnisdialog und die Statusanzeige im Garmin-Reiter nennen die verwendeten Datenquellen, die Anzahl der Bluetooth-Pakete, die Messphasen und den Speicherort der ZIP. Fehlende Dateien und Unterschiede zwischen TTN-Protokoll und HCI-Auswertung werden getrennt gemeldet.
