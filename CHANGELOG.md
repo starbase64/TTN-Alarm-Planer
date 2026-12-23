@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.10
+
+Test V ist oben in der Garmin-Übersicht sichtbar. Er kann den letzten unveränderten S-Versuch aus dem Protokoll übernehmen oder unabhängig mit eigener Zeitmessung gestartet werden. V erhält eine eigene Messzeile. Kein neuer Upload erforderlich.
+
 ## 0.6.9
 
 Test V ergänzt einen erfolglosen S-Versuch mit zwei Minuten Wartezeit und bei Bedarf einer reinen Lesekontrolle. Die lokale Bluetooth-Auswertung verarbeitet HCI-Dateien und passende Android-Fehlerberichte. Sie unterstützt experimentell MLR und exportiert Ereignisse und den Vergleich zweier Aufnahmen als CSV.
