@@ -1,0 +1,227 @@
+# TTN Alarm Planer · Änderungsprotokoll
+
+Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
+
+## 0.6.6
+
+Einzeltests K–P und optionale Rückkehr zu Home.
+
+## 0.6.5
+
+Hintergrundtests K–M und Expertenbereich.
+
+## 0.6.4
+
+Testreihe H–J mit Startabständen und Erfolgsstatistik.
+
+## 0.6.3
+
+Test G, 18:00 einschalten und Garmin Connect automatisch öffnen.
+
+## 0.6.2
+
+Trennungstest F mit 10/30/60 s, Lesekontrolle und optionalem Sync.
+
+## 0.6.1
+
+Lesetest ohne Upload, Sync-Vergleich E und Diagnose 5052/5036.
+
+## 0.6.0
+
+Test D mit verzögerter Sync-Anfrage und 5043/5044-Diagnose.
+
+## 0.5.9
+
+Übernahmetest A/B/C, Lesekontrolle und BTSnoop-Auswertung.
+
+## 0.5.8
+
+CSV prüfen und vorhandene Messwerte kopieren.
+
+## 0.5.7
+
+Langzeittest mit Kontrollen nach 90, 180 und 300 Sekunden.
+
+## 0.5.6
+
+Automatische Sync-Anfrage im geführten Test.
+
+## 0.5.5
+
+Bluetooth-Live-Diagnose und lokale ADB-Weiterleitung.
+
+## 0.5.4
+
+Geführte Schalttests und aufgeräumtes Garmin-Menü.
+
+## 0.5.3
+
+Schichtplan-Rückmeldung und Schalttests bei gesperrtem Telefon.
+
+## 0.5.2
+
+Profilzuordnung, Schichtplan, Mehrfachauswahl und Sync-Test.
+
+## 0.5.1
+
+vier Wecker einzeln schalten, FIT-Filter und Phasenzeiten.
+
+## 0.5.0
+
+19 Uhr per Mini-FIT einschalten und Blockgröße testen.
+
+## 0.4.9
+
+Mini-FIT und Bluetooth-Geschwindigkeitstest.
+
+## 0.4.8
+
+Bluetooth-Test zum Ausschalten des 19-Uhr-Weckers vor Connect-Sync.
+
+## 0.4.7
+
+geführter Einschaltversuch, Bluetooth-Prüfung und Dienstübersicht.
+
+## 0.4.6
+
+19-Uhr-Wecker ausschalten und Übernahme separat prüfen.
+
+## 0.4.5
+
+Weckermenü, Sync und FIT getrennt prüfen.
+
+## 0.4.4
+
+getrennte Sync-Diagnose und BUSY-Wartezeiten ohne Upload.
+
+## 0.4.3
+
+Transferstatus vor Upload und verlängerte Bluetooth-Sitzung.
+
+## 0.4.2
+
+Übernahmetest ohne Upload mit Transferstatus und FIT-Vergleich.
+
+## 0.4.1
+
+Bluetooth-Tests und Kontrollabrufe im Vordergrunddienst.
+
+## 0.4.0
+
+Core Sync bei BUSY auf der TTN-Verbindung, Kontrollabrufe und Diagnose.
+
+## 0.3.9
+
+sichtbarer Start ohne USB und Diagnose der Freigabe.
+
+## 0.3.8
+
+19:00 in beide Richtungen und Übernahmetest ohne Neustart.
+
+## 0.3.7
+
+19-Uhr-Einschaltversuch ohne USB mit Sicherungsabgleich.
+
+## 0.3.6
+
+MTU, 19-Uhr-Einschalttest und zeitversetzte Kontrollen.
+
+## 0.3.5
+
+5004-Blockgrößen, adaptive Zeitlimits und Übertragungsdiagnose.
+
+## 0.3.4
+
+Bluetooth-Aktualisierung und experimenteller 19-Uhr-Schreibtest mit USB-Abgleich.
+
+## 0.3.3
+
+FIT-Sicherung, USB-Vergleich und lokaler 19-Uhr-Test.
+
+## 0.3.2
+
+Menüsuche ohne Sportprofile, Wecker-Direkttest und lokale FIT-Schaltprobe.
+
+## 0.3.1
+
+Suchstand reparieren und bei Lesefehlern automatisch neu starten.
+
+## 0.3.0
+
+Automatische Menüsuche ohne Fokusmodi und Fortschrittsanzeige.
+
+## 0.2.9
+
+Menüsuche fortsetzen und Uhren, Schlaf, Zeit und Schichtkalender priorisieren.
+
+## 0.2.8
+
+Menübaum, CSV-Export und vereinfachter Garmin-Reiter.
+
+## 0.2.7
+
+Realtime-Initialisierung, Hauptmenü und ID-Diagnose.
+
+## 0.2.6
+
+Realtime-Antworten 5043 und 5044, Statuscodes und Zuordnung.
+
+## 0.2.5
+
+Weckermenü lesen, Verzeichnissuche und zeitversetzte Abrufe.
+
+## 0.2.4
+
+Manueller Wellness-Test mit Vorher-Nachher-Vergleich.
+
+## 0.2.3
+
+Realtime Settings und korrigierter Diagnoseexport.
+
+## 0.2.2
+
+SYNC_READY und Diagnose für vier Abrufwege.
+
+## 0.2.1
+
+Drei Bluetooth-Abrufmethoden und Weckervergleich.
+
+## 0.2.0
+
+Read Garmin alarms via Multi-Link.
+
+## 0.1.10
+
+Multi-Link session and directory pagination.
+
+## 0.1.9
+
+Multi-Link directory diagnostics.
+
+## 0.1.8
+
+BLE-Gerätedaten und FIT-Weckervergleich.
+
+## 0.1.7
+
+Lesende BLE-Diagnose und CSV-Export.
+
+## 0.1.6
+
+GitHub-Updates unabhängig vom Offline-Import.
+
+## 0.1.5
+
+Passive Gerätediagnose für Garmin Connect.
+
+## 0.1.4
+
+Zweiter Abrufweg und Update-Diagnose.
+
+## 0.1.3
+
+Garmin Connect Test und Statusprüfung.
+
+## 0.1.2
+
+signierte Android-App und Updateinformationen.
