@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.26
+
+AF bis AI prüfen experimentell, ob FOREGROUND-Meldungen nach dem Upload den 18-Uhr-Wecker umschalten. AF sendet einmal, AG zweimal mit 187 ms Zielabstand. AH und AI warten auf die erste Bestätigung. AI protokolliert Zeitanfragen ausführlicher. TTN öffnet bei diesen Tests Garmin Connect nicht. Die Kopplung bleibt erhalten. Automatischer ZIP-Export nach Abschluss. Kein Shizuku erforderlich.
+
 ## 0.6.25
 
 Die Bluetooth-Diagnose wertet aktuelle und rotierte HCI-Logs gemeinsam aus. AD und AE korrigieren eindeutige Zeitversätze anhand lokaler Messdaten. AD ergänzt die gemeinsame Zeitleiste um eine Auswertung der FOREGROUND-Meldungen pro Kanal. Die ZIP-Dateien enthalten Angaben zur Zeitkorrektur und den ausgewerteten Logs. Kopplung und Weckereinstellungen bleiben beim Auswerten unverändert. Kein Shizuku erforderlich.
