@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.16
+
+W, X und Y prüfen die Kanäle 3 bis 0 vor dem Auslesen und erneut nach der Sendebestätigung. TTN beobachtet alle geeigneten Kanäle gleichzeitig. Ein Kanal kommt nach 15 Sekunden durchgehender Ruhe infrage. Bei Gleichstand hat Kanal 3 Vorrang. Nach 60 Sekunden ohne geeigneten Kanal endet die Beobachtung ohne Schreibversuch.
+
+Der Multi-Link-Bericht zeigt Kanal, Zeitpunkt, Länge und grobe Paketart sowie die Auswahl. Die Kopplung bleibt erhalten. TTN öffnet Garmin Connect bei diesen Tests nicht und wiederholt den Versand nicht automatisch.
+
 ## 0.6.15
 
 W, X und Y nutzen den Verbindungsweg von Test Z auf Kanal 3. TTN beobachtet den Kanal vor dem Auslesen und nach der Sendebestätigung jeweils 15 Sekunden. Bei Datenverkehr während dieser Zeit bricht TTN ab. Es gibt keinen automatischen Kanalwechsel und keinen automatischen Neuversand. TTN beendet nur die eigene lokale Anmeldung und behält die Kopplung bei.
