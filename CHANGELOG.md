@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.24
+
+AE zeigt pro Bericht den erkannten HCI-Zeitraum oder den Fehlergrund an. Teilweise überlappende Mitschnitte werden als Teilvergleich ausgewertet. Auch ohne passenden Mitschnitt können die lokalen Lesedaten als ZIP gesichert werden. Die gespeicherte AE-Messung aus 0.6.23 bleibt beim Update erhalten.
+
 ## 0.6.23
 
 AE ergänzt einen Lesetest ohne Weckeränderung. TTN vergleicht Zeiten, Richtung und Größe beobachteter BLE-Blöcke mit einem neuen Android-HCI-Bericht und exportiert das Ergebnis für vier Kanäle als ZIP. Treffer sind Kandidaten. Fehlende Treffer beweisen keine Herstellerfilterung. Kein Shizuku erforderlich.
