@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.30
+
+Unter Garmin fragt AR die Details für So–Mo ab. AS untersucht alle sieben Nächte und ihre erreichbaren Untermenüs. AT sucht zusätzlich nach Weckern, intelligentem Wecken und Zeitfeldern in den Tages-, Uhren- und Zeitmenüs sowie im möglichen Weckermenü. Treffer sind Hinweise. AU1 und AU2 vergleichen die Menüantworten für So–Mo und die Settings.fit derselben Uhr. Die früheren Tests AN bis AQ bleiben erreichbar.
+
+TTN liest die Einstellungen ohne Shizuku, öffnet Garmin Connect nicht und ändert die Kopplung nicht. Für den automatischen ZIP-Export TTN_Apps freigeben. Private Diagnoseberichte unter TTN_Apps/AlarmPlaner enthalten die abgefragten Seiten, Verknüpfungen, mögliche Treffer, Rohdaten und Weckerzeiten. Bei fehlendem Ordnerzugriff die letzte ZIP manuell speichern.
+
 ## 0.6.29
 
 Unter Garmin lesen AN die Fokusmodi, AO die Schlaf-Einstellungen und AP den Wochenplan aus, soweit die Uhr Werte liefert. AQ vergleicht zwei Messungen derselben Uhr. Zeitangaben sind Hinweise auf Einstellungen und belegen keinen Wecker. TTN ändert keine Wecker oder Fokusoptionen und öffnet Garmin Connect nicht. Kein Shizuku erforderlich.
