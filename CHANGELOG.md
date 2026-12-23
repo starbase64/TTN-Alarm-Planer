@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.23
+
+AE ergänzt einen Lesetest ohne Weckeränderung. TTN vergleicht Zeiten, Richtung und Größe beobachteter BLE-Blöcke mit einem neuen Android-HCI-Bericht und exportiert das Ergebnis für vier Kanäle als ZIP. Treffer sind Kandidaten. Fehlende Treffer beweisen keine Herstellerfilterung. Kein Shizuku erforderlich.
+
 ## 0.6.22
 
 AD ergänzt den lokalen ZIP-Export um sieben Tabellen mit Paketzeiten, Kanalstatistiken, Fehlergründen, Strukturmerkmalen von 5034/5035 und einem Zeitfenster für den Upload. Ältere Messungen ohne Zeitanker erhalten nach Möglichkeit eine gekennzeichnete Schätzung. Die Ergebnisanzeige unterscheidet Fehler im gesamten Bericht von Fehlern während der Messung. Keine zusätzlichen Befehle an die Uhr, kein Shizuku erforderlich.
