@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.15
+
+W, X und Y nutzen den Verbindungsweg von Test Z auf Kanal 3. TTN beobachtet den Kanal vor dem Auslesen und nach der Sendebestätigung jeweils 15 Sekunden. Bei Datenverkehr während dieser Zeit bricht TTN ab. Es gibt keinen automatischen Kanalwechsel und keinen automatischen Neuversand. TTN beendet nur die eigene lokale Anmeldung und behält die Kopplung bei.
+
+Die Tests stehen bei bereits eingelesener Uhr oben im Garmin-Menü. W schaltet 18 Uhr ein, X aus. Beide fragen eine Synchronisierung an. Y schaltet ohne diese Anfrage um. Bitte den tatsächlichen Zustand an der Uhr prüfen.
+
 ## 0.6.14
 
 Test Z beobachtet Kanal 3 oder optional Kanal 2 für 15 Sekunden. Bei bereits aktivierten Benachrichtigungen und ausbleibendem Verkehr versucht TTN einmal, die Wecker auszulesen. Kein Wecker-Upload und keine Änderung der Benachrichtigungseinstellungen auf der Uhr. Z und der passive Test protokollieren bis zu zwölf Drei-Byte-Meldungen pro Kanal in Hexdarstellung.
