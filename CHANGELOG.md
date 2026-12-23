@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.12
+
+Findet TTN vor dem Datentransfer keinen freien Multi-Link-Kanal, baut die App ihren Bluetooth-Zugriff nach 3, 10 und 30 Sekunden neu auf. Die Anzeige zeigt den nächsten Versuch. Bei erfolgloser Kanalsuche lässt sich der Multi-Link-Bericht bei W, X und Y direkt speichern. Er enthält die gelesenen Kanalwerte und die Ergebnisse der Abmeldung auf Uhr und Handy. Kein automatischer Neuversand. Die Kopplung mit Garmin Connect bleibt erhalten.
+
 ## 0.6.11
 
 W und X testen das Ein- und Ausschalten des 18-Uhr-Weckers mit einer zusätzlichen Sync-Anfrage. Y dient zum Vergleich ohne diese Anfrage. Nach Verbindungsende erinnert TTN bis zu 60 Minuten an die Kontrolle auf der Uhr. Die Zeitpunkte der Eingaben und offene Protokollanfragen erscheinen im CSV-Export. Garmin Connect bleibt gekoppelt und wird in diesen Tests von TTN nicht geöffnet. P bis U sind unter „Weitere Tests“ verfügbar.
