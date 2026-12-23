@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.14
+
+Test Z beobachtet Kanal 3 oder optional Kanal 2 für 15 Sekunden. Bei bereits aktivierten Benachrichtigungen und ausbleibendem Verkehr versucht TTN einmal, die Wecker auszulesen. Kein Wecker-Upload und keine Änderung der Benachrichtigungseinstellungen auf der Uhr. Z und der passive Test protokollieren bis zu zwölf Drei-Byte-Meldungen pro Kanal in Hexdarstellung.
+
+Die Updateprüfung vergleicht jetzt die Versionscodes von GitHub Raw und der GitHub-API. Bei unterschiedlichen Ständen wird der höhere gültige Code bevorzugt. Die Info-Seite zeigt den installierten Code und die Ergebnisse der Quellen.
+
 ## 0.6.13
 
 Der passive Kanaltest liest die Benachrichtigungseinstellungen ab Kanal 3 und zählt 30 Sekunden lang eingehende Meldungen auf bereits aktivierten Kanälen. Der separate Bericht lässt sich kopieren oder als CSV speichern. Der Test ändert keine Wecker, sendet keine Garmin-Steuerbefehle und öffnet Garmin Connect nicht. Ausbleibende Meldungen belegen keinen freien Kanal.
