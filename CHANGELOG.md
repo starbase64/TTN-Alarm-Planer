@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.28
+
+Reine Lesediagnose für Settings.fit. Unter Garmin zuerst A mit dem Displaydesign „Schlaf“ sichern. Nach bestätigter Sicherung nur das Displaydesign an der Uhr auf Normal zurückstellen und B lesen. Garmin Connect gekoppelt und geschlossen lassen. TTN während des Abrufs sichtbar lassen.
+
+Vergleich mit der lokalen Sicherung, falls vorhanden, oder einer manuell gewählten Settings.fit. Die private ZIP enthält abweichende Bytes, FIT-Feldnummern und Weckerzeiten. Keine vollständigen FIT-Dateien in der ZIP. Die Differenzen allein belegen keine Ursache. Schreibtests und Connect-Start sind deaktiviert.
+
 ## 0.6.27
 
 AJ bis AM testen vollständige Zeitantworten. Die Uhr kann die Handyzeit übernehmen. Nur bei korrekter automatischer Uhrzeit und mitteleuropäischer Winterzeit starten. TTN sichtbar und das Handy entsperrt lassen.
