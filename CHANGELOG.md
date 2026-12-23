@@ -2,6 +2,17 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.27
+
+AJ bis AM testen vollständige Zeitantworten. Die Uhr kann die Handyzeit übernehmen. Nur bei korrekter automatischer Uhrzeit und mitteleuropäischer Winterzeit starten. TTN sichtbar und das Handy entsperrt lassen.
+
+- AJ liest die Uhr und sendet zweimal FOREGROUND ohne Wecker-Upload.
+- AK überträgt die Änderung für 18 Uhr und beantwortet Zeitanfragen ohne zusätzliches FOREGROUND.
+- AL ergänzt zwei FOREGROUND-Meldungen. Die zweite folgt auf die erste Bestätigung.
+- AM fordert nach beiden Bestätigungen und zwei Zeitantworten zusätzlich einmal CutWellnessFiles mit Wert 0 an. Dies kann eine Wellness-Datei abschließen.
+
+Die Kopplung bleibt erhalten. TTN öffnet bei diesen Versuchen Garmin Connect nicht. Kein Shizuku erforderlich. Automatischer ZIP-Export. Alle Versuche sind experimentell. Wecker und Uhrzeit direkt an der Uhr prüfen.
+
 ## 0.6.26
 
 AF bis AI prüfen experimentell, ob FOREGROUND-Meldungen nach dem Upload den 18-Uhr-Wecker umschalten. AF sendet einmal, AG zweimal mit 187 ms Zielabstand. AH und AI warten auf die erste Bestätigung. AI protokolliert Zeitanfragen ausführlicher. TTN öffnet bei diesen Tests Garmin Connect nicht. Die Kopplung bleibt erhalten. Automatischer ZIP-Export nach Abschluss. Kein Shizuku erforderlich.
