@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.13
+
+Der passive Kanaltest liest die Benachrichtigungseinstellungen ab Kanal 3 und zählt 30 Sekunden lang eingehende Meldungen auf bereits aktivierten Kanälen. Der separate Bericht lässt sich kopieren oder als CSV speichern. Der Test ändert keine Wecker, sendet keine Garmin-Steuerbefehle und öffnet Garmin Connect nicht. Ausbleibende Meldungen belegen keinen freien Kanal.
+
 ## 0.6.12
 
 Findet TTN vor dem Datentransfer keinen freien Multi-Link-Kanal, baut die App ihren Bluetooth-Zugriff nach 3, 10 und 30 Sekunden neu auf. Die Anzeige zeigt den nächsten Versuch. Bei erfolgloser Kanalsuche lässt sich der Multi-Link-Bericht bei W, X und Y direkt speichern. Er enthält die gelesenen Kanalwerte und die Ergebnisse der Abmeldung auf Uhr und Handy. Kein automatischer Neuversand. Die Kopplung mit Garmin Connect bleibt erhalten.
