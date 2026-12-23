@@ -2,6 +2,14 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.8
+
+Die Einzeltests S, T und U prüfen drei Bluetooth-Auslöser für 18:00 ohne Öffnen von Garmin Connect durch TTN. Nach der Trennung folgen 30 Sekunden Wartezeit und die Kontrolle an der Uhr. Die CSV erfasst Antwort, Sync-Meldung und zusätzlichen Abschluss. Keine Kopplungsänderung. Die Wirkung auf der Uhr ist noch offen.
+
+## 0.6.7
+
+Vergleichstests P, Q und R mit sichtbarem Connect und 90 Sekunden Beobachtung.
+
 ## 0.6.6
 
 Einzeltests K–P und optionale Rückkehr zu Home.
