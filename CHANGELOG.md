@@ -2,6 +2,10 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.25
+
+Die Bluetooth-Diagnose wertet aktuelle und rotierte HCI-Logs gemeinsam aus. AD und AE korrigieren eindeutige Zeitversätze anhand lokaler Messdaten. AD ergänzt die gemeinsame Zeitleiste um eine Auswertung der FOREGROUND-Meldungen pro Kanal. Die ZIP-Dateien enthalten Angaben zur Zeitkorrektur und den ausgewerteten Logs. Kopplung und Weckereinstellungen bleiben beim Auswerten unverändert. Kein Shizuku erforderlich.
+
 ## 0.6.24
 
 AE zeigt pro Bericht den erkannten HCI-Zeitraum oder den Fehlergrund an. Teilweise überlappende Mitschnitte werden als Teilvergleich ausgewertet. Auch ohne passenden Mitschnitt können die lokalen Lesedaten als ZIP gesichert werden. Die gespeicherte AE-Messung aus 0.6.23 bleibt beim Update erhalten.
