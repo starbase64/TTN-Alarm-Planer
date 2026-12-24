@@ -2,6 +2,18 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.44
+
+Drei Vergleichsversuche für den 18-Uhr-Wecker bei geschlossener Garmin-Connect-App.
+
+- BX schaltet von EIN auf AUS und fordert danach 47.3 mit Parameter 01 an.
+- BY schaltet von AUS auf EIN und fordert danach 47.3 mit Parameter 01 an.
+- BZ verwendet dieselbe Schaltrichtung wie BX und lässt den zusätzlichen Befehl weg.
+
+Die App fragt den tatsächlichen Schalterstand nach 30, 60, 90, 120 und 180 Sekunden ab. Bitte dafür direkt an der Uhr nachsehen. Die Zeiten laufen ab der Upload-Bestätigung. Verpasste Messungen lassen sich markieren.
+
+Bei belegter Bluetooth-Anmeldung kann die App vor dem Upload nach acht Sekunden noch einmal die Kanäle prüfen. Kein automatischer Neuversand. Nur einen entbehrlichen Wecker testen, alle vier Wecker und Smart Wake vergleichen und anschließend selbst wiederherstellen. Die Wirkung von 47.3 auf die Übernahme der Einstellungen wird noch untersucht.
+
 ## 0.6.43
 
 Drei experimentelle Versuche für den 18-Uhr-Wecker bei geschlossener Garmin-Connect-App. Jeder Versuch liest den Ausgangszustand erneut und überträgt nach Bestätigung einmal vier Weckerdatensätze. Nur der Schalter für 18 Uhr soll auf AUS wechseln.
