@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.32
+
+AW liest das verfügbare Verzeichnis und Settings.fit. AX sendet nach Bestätigung einmalig die vier Weckerdatensätze mit 18:00 auf Aus und fragt nach Abschlussquittung sofort auf derselben Verbindung das Verzeichnis ab. Nur durchführen, wenn der Wecker entbehrlich ist. Auch verzögerte Änderungen sind möglich. Keine automatische Rückstellung.
+
+AY vergleicht die Dateikennungen und Metadaten automatisch. AZ liest nach Neuverbindung Verzeichnis und FIT erneut. Automatischer ZIP-Export nach TTN_Apps/AlarmPlaner mit Kennzeichnung unvollständiger Listen. Schlafplan unverändert lassen. Garmin Connect bleibt gekoppelt und wird von den Tests nicht geöffnet. Ohne Shizuku.
+
 ## 0.6.31
 
 AV prüft den normalen 18:00-Wecker. AV1 liest den Ausgangszustand. AV2 überträgt nach Bestätigung einmalig die vier Weckerdatensätze mit 18:00 auf Aus. Nur durchführen, wenn der Wecker entbehrlich ist. TTN fragt den sichtbaren Zustand ab und führt bei Bedarf durch eine manuelle Änderung des Schlafplans direkt an der Uhr. AV3 liest die Daten erneut und vergleicht sie. Schlafplan und Wecker danach selbst prüfen und ggf. zurückstellen. Kein automatischer Neuversand und keine automatische Rückstellung.
