@@ -2,6 +2,14 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.39
+
+BN übernimmt die Zeitmarken aus 0.6.38 und korrigiert die fälschlich als weiterer Wechsel gespeicherte Abschlussmarke beim Einlesen. Den vorhandenen Fehlerbericht vor dem Zurücksetzen erneut auswerten. Bei Problemen unterscheidet die App unter anderem ungültige Zeitmarken, fehlende HCI-Logs, Zugriffsfehler und unpassende Zeiträume.
+
+BO vergleicht den 18-Uhr-Wecker, den 19-Uhr-Wecker, die Tastentöne und zwei Kontrollzeitpunkte ohne Bedienung der Uhr. Nur mit zwei entbehrlichen Weckern und einem separaten Tastentonschalter testen. Bei jedem zweiten Signal des jeweiligen Paars die Änderung manuell zurücknehmen. Auch nach Abbruch alle Einstellungen prüfen.
+
+Die lokale Auswertung trennt exakte Treffer von Varianten des Felds 42.7. Die Datei field42-7.csv enthält Zeitabstände und mögliche Empfangsbestätigungen. Die Bedeutung des Signals ist noch offen. Der vollständige Android-Bericht bleibt auf dem Telefon.
+
 ## 0.6.38
 
 BN vergleicht acht manuell bestätigte Weckerwechsel mit dem Bluetooth-Protokoll eines lokal ausgewählten Android-Fehlerberichts. TTN baut während BN keine eigene Verbindung zur Uhr auf.
