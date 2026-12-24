@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.33
+
+AW und AZ lesen die bereits eindeutig gefundene Settings.fit auch nach einem Fehlerstatus beim Weiterblättern. Bei weniger als 100 Einträgen endet die Auflistung. Meldet die Uhr noch einen positiven Folgewert, kennzeichnet TTN das Ende als unbestätigt. Ohne Treffer folgt eine gefilterte Suche. Die Verzeichnisabfrage nach AX bleibt auf derselben Verbindung.
+
+Die Diagnose-ZIP enthält je Aufnahme pages.csv und types.csv mit Seitenparametern, Fehlerfeldern und zusätzlichen Merkmalen unbekannter Dateitypen. Das Testkürzel im Bericht wurde korrigiert. Zuerst nur AW wiederholen. Keine Änderung der Kopplung, kein Start von Garmin Connect, kein Shizuku.
+
 ## 0.6.32
 
 AW liest das verfügbare Verzeichnis und Settings.fit. AX sendet nach Bestätigung einmalig die vier Weckerdatensätze mit 18:00 auf Aus und fragt nach Abschlussquittung sofort auf derselben Verbindung das Verzeichnis ab. Nur durchführen, wenn der Wecker entbehrlich ist. Auch verzögerte Änderungen sind möglich. Keine automatische Rückstellung.
