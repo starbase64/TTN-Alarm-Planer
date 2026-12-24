@@ -2,6 +2,14 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.40
+
+BP und BQ speichern Beginn und Bestätigung jeder Aktion getrennt. TTN analysiert den lokalen Android-Fehlerbericht und stellt keine eigene Bluetooth-Verbindung zur Uhr her. Vorher das HCI-Protokoll aktivieren, Bluetooth neu starten und auf die Wiederverbindung warten. Nur einen entbehrlichen 18-Uhr-Wecker verwenden. Ausgangswerte merken und nach jedem Paar wiederherstellen. Smart Wake und Schlafplan unverändert lassen.
+
+- BP vergleicht je vier Änderungen am Schalter, am Weckton bei bleibender Vibration, an der Uhrzeit zwischen 18:00 und 18:01 und an der Displayhelligkeit. 18:01 muss frei sein. Nachlauf je 12 Sekunden.
+- BQ vergleicht zwei Schalterwechsel bei geschlossenem Connect und zwei mit Connect sichtbar im geteilten Bildschirm. Keine manuelle Synchronisierung starten. Nachlauf je 25 Sekunden. Empfangsbestätigungen und mögliche Datenabrufe werden getrennt ausgewertet. Das Protokoll belegt keine App-Zuordnung.
+- Je Versuch direkt nach Abschluss einen eigenen Android-Fehlerbericht erstellen und lokal auswerten. Vor dem Zurücksetzen die kleine Diagnose-ZIP sichern. Nach dem letzten Versuch die HCI-Aufzeichnung deaktivieren und Bluetooth neu starten.
+
 ## 0.6.39
 
 BN übernimmt die Zeitmarken aus 0.6.38 und korrigiert die fälschlich als weiterer Wechsel gespeicherte Abschlussmarke beim Einlesen. Den vorhandenen Fehlerbericht vor dem Zurücksetzen erneut auswerten. Bei Problemen unterscheidet die App unter anderem ungültige Zeitmarken, fehlende HCI-Logs, Zugriffsfehler und unpassende Zeiträume.
