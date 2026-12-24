@@ -2,6 +2,16 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.41
+
+Unter Garmin trennen drei Versuche das Öffnen von Connect, die manuelle Synchronisierung und die Beobachtungen an der Uhr.
+
+- BR markiert das Öffnen der App und die anschließende manuelle Synchronisierung getrennt.
+- BS beginnt bei bereits geöffnetem Connect nach Ende der automatischen Synchronisierung. Die Auswertung erfasst Befehle und ordnet Dateianfragen den erkennbaren FIT-Typen zu.
+- BT ist ein optionaler echter Schreibversuch. Nur bei entbehrlichem, eingeschaltetem 18-Uhr-Wecker und vollständiger Übereinstimmung aller vier Wecker einschließlich Smart Wake bestätigen. TTN überträgt nach Bestätigung einmal vier Weckerdatensätze mit dem Ziel, ausschließlich 18:00 auszuschalten. Kein automatischer Neuversand und keine automatische Rückstellung. Alle Wecker am Ende oder bei Abbruch selbst kontrollieren und wiederherstellen.
+
+BR und BS beobachten nur. Android-HCI-Protokoll aktivieren, Bluetooth neu starten und Wiederverbindung abwarten. Je Versuch unmittelbar nach Abschluss einen eigenen Android-Fehlerbericht erstellen und lokal auswerten. Nur die kleine TTN-Diagnose-ZIP teilen. Nach der letzten Messung HCI-Protokoll ausschalten und Bluetooth neu starten.
+
 ## 0.6.40
 
 BP und BQ speichern Beginn und Bestätigung jeder Aktion getrennt. TTN analysiert den lokalen Android-Fehlerbericht und stellt keine eigene Bluetooth-Verbindung zur Uhr her. Vorher das HCI-Protokoll aktivieren, Bluetooth neu starten und auf die Wiederverbindung warten. Nur einen entbehrlichen 18-Uhr-Wecker verwenden. Ausgangswerte merken und nach jedem Paar wiederherstellen. Smart Wake und Schlafplan unverändert lassen.
