@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.35
+
+BE liest den eingeschalteten 18:00-Wecker. Bei BF den Wecker direkt an der Uhr ausschalten und sofort bestätigen. BG startet die Lesevorgänge nach 30 Sekunden, 2 und 5 Minuten ab BF. TTN währenddessen im Reiter Garmin sichtbar lassen. BH vergleicht alle vier Messungen automatisch. Falls die FIT-Dateien identisch bleiben, ermöglicht BI einen weiteren Vergleich nach einem freiwilligen manuellen Neustart der Uhr. Den gewünschten Weckerzustand anschließend selbst wiederherstellen.
+
+Die Verzeichnisabfrage erkennt wiederholte Einträge anhand der Kennungen und kann bei aktiver Sitzung auch mit gleichbleibendem Transaktionswert fortfahren. ZIP-Export nach TTN_Apps/AlarmPlaner. Die neue Messreihe liest ausschließlich, lässt die Kopplung bestehen und öffnet Garmin Connect nicht. Kein Shizuku erforderlich.
+
 ## 0.6.34
 
 BA bis BD untersuchen den normalen 18:00-Wecker mit drei reinen Lesevorgängen. BA erfasst den eingeschalteten Zustand. Bei BB den Wecker direkt an der Uhr ausschalten und in TTN bestätigen. BC liest bei ausgeschaltetem Wecker. Vor BD den Wecker an der Uhr wieder einschalten. Auch bei Abbruch den gewünschten Zustand selbst wiederherstellen.
