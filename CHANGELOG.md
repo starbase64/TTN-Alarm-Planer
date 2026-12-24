@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.42
+
+Der Import von BR, BS und BT akzeptiert die in 0.6.41 gespeicherten Zeilenenden. Dadurch entfällt die fehlerhafte Meldung über ungültige Zeitmarken bei einer vollständig abgeschlossenen Messung.
+
+Über die bestehende Installation aktualisieren. Vor dem Zurücksetzen unter Garmin denselben bereits gespeicherten Android-Fehlerbericht erneut auswerten. Dafür ist kein neuer Versuch erforderlich. Neue Diagnose-ZIPs tragen die Kennung 642.
+
 ## 0.6.41
 
 Unter Garmin trennen drei Versuche das Öffnen von Connect, die manuelle Synchronisierung und die Beobachtungen an der Uhr.
