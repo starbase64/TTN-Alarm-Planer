@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.37
+
+Die App zeigt ein gefundenes Update auch dann an, wenn das Fenster erst nach der Prüfung aktiv wird. Eine beim Start wegen einer Bluetooth-Sitzung ausgelassene Prüfung wird nachgeholt. Im Info-Bereich bleiben die Ergebnisse beider GitHub-Abrufe sichtbar.
+
+Diese Version enthält auch die Lesediagnose BJ bis BM aus der privaten Testversion 0.6.36. Zwei Referenzmessungen, eine manuelle Schalteränderung und eine vorübergehende Zeitänderung helfen dabei, die Anzeige an der Uhr mit der gelesenen Datei zu vergleichen. Nur mit einem entbehrlichen 18:00-Wecker und freier Zeit 18:01 testen. Den Wecker zum Schluss oder bei Abbruch selbst wiederherstellen und prüfen.
+
 ## 0.6.35
 
 BE liest den eingeschalteten 18:00-Wecker. Bei BF den Wecker direkt an der Uhr ausschalten und sofort bestätigen. BG startet die Lesevorgänge nach 30 Sekunden, 2 und 5 Minuten ab BF. TTN währenddessen im Reiter Garmin sichtbar lassen. BH vergleicht alle vier Messungen automatisch. Falls die FIT-Dateien identisch bleiben, ermöglicht BI einen weiteren Vergleich nach einem freiwilligen manuellen Neustart der Uhr. Den gewünschten Weckerzustand anschließend selbst wiederherstellen.
