@@ -2,6 +2,16 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.43
+
+Drei experimentelle Versuche für den 18-Uhr-Wecker bei geschlossener Garmin-Connect-App. Jeder Versuch liest den Ausgangszustand erneut und überträgt nach Bestätigung einmal vier Weckerdatensätze. Nur der Schalter für 18 Uhr soll auf AUS wechseln.
+
+- BU sendet nach bestätigter Übertragung 47.3 mit Parameter 01.
+- BV sendet nur 47.6 als zusätzlichen Befehl.
+- BW sendet 47.3, fragt bei Erfolg zwei begrenzte Dateilisten ab und sendet anschließend 47.6.
+
+47.3 kann Wellness-Dateien abschließen. Die Wirkung von 47.6 ist unbekannt. Eine Empfangsbestätigung belegt keine Änderung des Weckers. Direkt an der Uhr und nach 30 Sekunden kontrollieren. Alle Wecker und Smart Wake selbst prüfen und wiederherstellen. Kein automatischer Neuversand. Nur die kleine Diagnose-ZIP weitergeben.
+
 ## 0.6.42
 
 Der Import von BR, BS und BT akzeptiert die in 0.6.41 gespeicherten Zeilenenden. Dadurch entfällt die fehlerhafte Meldung über ungültige Zeitmarken bei einer vollständig abgeschlossenen Messung.
