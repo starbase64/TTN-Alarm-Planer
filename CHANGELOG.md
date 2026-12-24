@@ -2,6 +2,14 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.38
+
+BN vergleicht acht manuell bestätigte Weckerwechsel mit dem Bluetooth-Protokoll eines lokal ausgewählten Android-Fehlerberichts. TTN baut während BN keine eigene Verbindung zur Uhr auf.
+
+Vorher das Bluetooth-HCI-Protokoll in den Entwickleroptionen aktivieren, Bluetooth neu starten und auf die Wiederverbindung warten. Nur einen entbehrlichen 18-Uhr-Wecker verwenden. Bei JETZT an der Uhr umschalten und sofort auf dem Telefon bestätigen. Nach acht Wechseln den Ausgangszustand überprüfen, den Nachlauf abwarten und die Messung abschließen. Sofort einen Fehlerbericht erstellen und lokal auswerten. HCI-Protokoll anschließend ausschalten und Bluetooth neu starten.
+
+Der Android-Bericht bleibt privat. Die BN-ZIP enthält relative Zeitmarken, Paketmetadaten und erkannte Ereignistypen. Auch andere Bluetooth-Verbindungen können sichtbar sein. Zeitkorrekturen sind Schätzungen. Ein ausbleibendes Signal beweist keine rein lokale Verarbeitung.
+
 ## 0.6.37
 
 Die App zeigt ein gefundenes Update auch dann an, wenn das Fenster erst nach der Prüfung aktiv wird. Eine beim Start wegen einer Bluetooth-Sitzung ausgelassene Prüfung wird nachgeholt. Im Info-Bereich bleiben die Ergebnisse beider GitHub-Abrufe sichtbar.
