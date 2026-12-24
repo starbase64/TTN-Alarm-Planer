@@ -2,6 +2,14 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.45
+
+Die Versuche CA, CB und CC setzen den 18-Uhr-Wecker ausdrücklich auf AUS, EIN und wieder AUS. Vor dem Senden alle vier Schalter an der Uhr ablesen, in TTN eintragen und die Zielübersicht prüfen. Die gespeicherten Schalterstände dürfen davon abweichen. Andere Änderungen an der Einstellungsdatei führen beim erneuten Lesen zum Abbruch.
+
+Nach bestätigtem Upload 90 Sekunden lang die Uhr nicht bedienen. TTN sichtbar und Garmin Connect geschlossen lassen. Zeigt die Uhr bei der ersten Kontrolle noch den gegenteiligen Zustand, sendet TTN nach der entsprechenden Eingabe einmal 47.3. Bei erreichtem Ziel, unklarer oder versäumter Eingabe entfällt der Befehl. Weitere Kontrollen nach 120 und 180 Sekunden ab Upload-Bestätigung.
+
+Nur einen entbehrlichen Wecker testen. Die App überträgt vier Weckerdatensätze. 47.3 kann Wellness-Dateien abschließen. Alle Wecker und Smart Wake anschließend direkt an der Uhr prüfen und bei Bedarf selbst wiederherstellen.
+
 ## 0.6.44
 
 Drei Vergleichsversuche für den 18-Uhr-Wecker bei geschlossener Garmin-Connect-App.
