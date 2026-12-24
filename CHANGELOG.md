@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.31
+
+AV prüft den normalen 18:00-Wecker. AV1 liest den Ausgangszustand. AV2 überträgt nach Bestätigung einmalig die vier Weckerdatensätze mit 18:00 auf Aus. Nur durchführen, wenn der Wecker entbehrlich ist. TTN fragt den sichtbaren Zustand ab und führt bei Bedarf durch eine manuelle Änderung des Schlafplans direkt an der Uhr. AV3 liest die Daten erneut und vergleicht sie. Schlafplan und Wecker danach selbst prüfen und ggf. zurückstellen. Kein automatischer Neuversand und keine automatische Rückstellung.
+
+Private Diagnose-ZIPs unter TTN_Apps/AlarmPlaner nach Ordnerfreigabe. Garmin Connect bleibt gekoppelt und wird von TTN nicht geöffnet. Kein Shizuku erforderlich.
+
 ## 0.6.30
 
 Unter Garmin fragt AR die Details für So–Mo ab. AS untersucht alle sieben Nächte und ihre erreichbaren Untermenüs. AT sucht zusätzlich nach Weckern, intelligentem Wecken und Zeitfeldern in den Tages-, Uhren- und Zeitmenüs sowie im möglichen Weckermenü. Treffer sind Hinweise. AU1 und AU2 vergleichen die Menüantworten für So–Mo und die Settings.fit derselben Uhr. Die früheren Tests AN bis AQ bleiben erreichbar.
