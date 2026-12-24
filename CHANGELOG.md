@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.34
+
+BA bis BD untersuchen den normalen 18:00-Wecker mit drei reinen Lesevorgängen. BA erfasst den eingeschalteten Zustand. Bei BB den Wecker direkt an der Uhr ausschalten und in TTN bestätigen. BC liest bei ausgeschaltetem Wecker. Vor BD den Wecker an der Uhr wieder einschalten. Auch bei Abbruch den gewünschten Zustand selbst wiederherstellen.
+
+Die abschließende ZIP unter TTN_Apps/AlarmPlaner enthält alle drei paarweisen Vergleiche der FIT-Dateien und der verfügbaren Verzeichniseinträge. Die Bestätigungen an der Uhr und der gelesene Zustand werden separat ausgewiesen. Keine Änderung des Schlafplans, kein Aufruf von Garmin Connect, keine Entkopplung und kein Shizuku für die neue Reihe.
+
 ## 0.6.33
 
 AW und AZ lesen die bereits eindeutig gefundene Settings.fit auch nach einem Fehlerstatus beim Weiterblättern. Bei weniger als 100 Einträgen endet die Auflistung. Meldet die Uhr noch einen positiven Folgewert, kennzeichnet TTN das Ende als unbestätigt. Ohne Treffer folgt eine gefilterte Suche. Die Verzeichnisabfrage nach AX bleibt auf derselben Verbindung.
