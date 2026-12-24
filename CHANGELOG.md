@@ -2,6 +2,16 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.46
+
+CD und CE setzen den 18-Uhr-Wecker auf AUS und EIN. CF setzt ihn auf AUS und sendet nach bestätigter Übertragung einmal 47.3. Das kann Wellness-Dateien abschließen. Nur einen entbehrlichen Wecker verwenden. Alle vier Schalter und Smart Wake prüfen.
+
+- Nach Abschluss der Übertragung die Uhr fünf Minuten ruhen lassen. Danach läuft die Stoppuhr weiter. Für die Beobachtungen gibt es keine Eingabefrist.
+- Sichtbaren Zustand vor dem Öffnen erfassen. Bei fehlender Anzeige „Nicht sichtbar“ wählen. Unmittelbar vor dem Öffnen des Alarmmenüs am Telefon die Zeit markieren und danach den Zustand im Menü eintragen.
+- Korrekturen lösen keinen Versand aus. Nach einer Korrektur des abgeschlossenen Versuchs denselben Bericht erneut auswerten.
+- Die Diagnose enthält die Beobachtungen und die Bluetooth-Meldungen 15 Sekunden vor und nach der Markierung. Eine Bildschirmänderung selbst ist im Bluetooth-Mitschnitt nicht direkt sichtbar.
+- Bei belegter Anmeldung vor dem Upload kann TTN nach 15 Sekunden eine neue Lesesitzung starten. Für den Schreibvorgang muss erneut bestätigt werden. Keine automatische Wiederholung eines Uploads.
+
 ## 0.6.45
 
 Die Versuche CA, CB und CC setzen den 18-Uhr-Wecker ausdrücklich auf AUS, EIN und wieder AUS. Vor dem Senden alle vier Schalter an der Uhr ablesen, in TTN eintragen und die Zielübersicht prüfen. Die gespeicherten Schalterstände dürfen davon abweichen. Andere Änderungen an der Einstellungsdatei führen beim erneuten Lesen zum Abbruch.
