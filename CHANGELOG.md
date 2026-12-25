@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.56
+
+- CY bis DC vergleichen die gespeicherten Weckereinstellungen mit der Anzeige auf der Uhr. CY lässt die Uhr fünf Minuten ruhen. CZ und DA lesen das Zeitmenü oder dessen Werte. DB und DC prüfen den Einfluss des Steuerungsmenüs und einer manuellen Synchronisierung.
+- Nur mit einem entbehrlichen 18-Uhr-Wecker testen. Nach Bestätigung am Telefon sendet die App einmal AUS, auch wenn die Datei bereits AUS meldet. Anschließend alle Wecker prüfen und bei Bedarf selbst zurückstellen.
+- Die App sichert die Ausgangsdatei lokal und speichert den Diagnosebericht in TTN_Apps.
+- Über ADB lassen sich die Testauswahl öffnen und der Fortschritt abfragen. Die Bestätigung zum Ausschalten bleibt am Telefon.
+
 ## 0.6.55
 
 - CV prüft den neuen Menüpfad Schritt für Schritt und fragt am Ziel die Werte ab.
