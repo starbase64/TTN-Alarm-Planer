@@ -2,6 +2,15 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.63 · Build 115
+
+- DK vergleicht Schlafzeiten aus FIT 2 mit ausgehenden FIT-41-Übertragungen. DK ändert selbst keine Uhrzeiten. Die bisherigen Versuche einschließlich der Schreibtests bleiben getrennt verfügbar.
+- Unter Garmin den Test „DK · Wochentage untersuchen“ öffnen. USB trennen, Originalzeiten für alle Aufstehtage sichern. Für die Beobachtung von Index 7 Bluetooth-HCI-Snoop vorab aktivieren, Bluetooth neu starten und Wiederverbindung abwarten. Nur die eigene Uhr verwenden.
+- A unverändert synchronisieren. B nur die Aufstehzeit am Montag um 5 Minuten nach hinten verschieben. C Montag wiederherstellen. D nur die Aufstehzeit am Sonntag um 10 Minuten nach hinten verschieben. E Sonntag wiederherstellen. Keine anderen Tage, Schlafstarts oder Alarme ändern. Bei gruppierten Tagen sicherstellen, dass nur der gewünschte Tag geändert wird. Keinen Tageswechsel durch die Verschiebung zulassen.
+- Nach jedem Schritt in Connect die Synchronisierung abschließen, dann in TTN FIT 2 lesen und dieselbe Uhr auswählen. Bei unerwartetem Ergebnis nach 60 Sekunden erneut lesen. Kontrollieren, dass die ursprünglichen Einstellungen wiederhergestellt sind, auch bei Abbruch.
+- Nach E einen vollständigen Android-Fehlerbericht erstellen, HCI-Snoop deaktivieren und die ZIP unter „HCI · Fehlerbericht öffnen“ lokal auswerten. Nur die DK-CSV exportieren. Sie enthält Schlafzeiten und Zeitstempel, eventuell auch aus älteren Transfers. Den vollständigen Fehlerbericht privat halten.
+- Die CSV enthält lokale Sekunden seit Mitternacht. −1 bedeutet fehlend, −2 widersprüchlich. TX markiert ausgehende Übertragungen in der Reihenfolge des HCI-Protokolls. Dessen Uhrzeit kann versetzt sein. Der Decoder erkennt das beobachtete komprimierte Format. Fehlende Treffer beweisen keine fehlende Übertragung. Die Rolle von Index 7 bleibt experimentell.
+
 ## 0.6.60
 
 - DG steht im Garmin-Reiter ganz oben. Die bisherigen Tests lassen sich ausklappen.
