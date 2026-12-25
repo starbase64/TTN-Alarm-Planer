@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.50
+
+- Bei blockiertem CK-Versuch lassen sich die vorhandenen Zeitmarken und Telefonereignisse direkt aus der Fehlermeldung in TTN_Apps sichern. Die Sicherung ist als ungeprüft gekennzeichnet.
+- Getrennte Hinweise für fehlerhafte Markierungen und Abweichungen zwischen Uhrzeit und Laufzeit. Versuch und Zeitmarken werden zusammen gespeichert.
+- Falls die laufende Messung den Download in der alten Version blockiert, die APK direkt als Update installieren. Die App vorher nicht deinstallieren.
+
 ## 0.6.49
 
 - Die Diagnose-ZIP wird nach der Auswertung direkt in TTN_Apps gespeichert. Bei Bedarf den Ordner einmal freigeben. Bereits erfasste Zeitmarken lassen sich erneut exportieren.
