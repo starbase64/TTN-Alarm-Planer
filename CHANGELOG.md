@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.49
+
+- Die Diagnose-ZIP wird nach der Auswertung direkt in TTN_Apps gespeichert. Bei Bedarf den Ordner einmal freigeben. Bereits erfasste Zeitmarken lassen sich erneut exportieren.
+- Die Dateinamen beginnen mit TTN-Diagnose-649. Beim CK-Export werden fremde HCI-Protokolle früherer Versuche ausgeschlossen.
+- Ab dem nächsten Update erscheinen Angebot und Fortschritt im gewählten Pearl- oder Obsidian-Design. Nach dem Herunterladen prüft die App die APK, startet die Installation und versucht, die App wieder zu öffnen. Android kann eine Bestätigung verlangen.
+
 ## 0.6.48
 
 CK führt ohne Umschalten durch Steuerungsmenü, Alarmübersicht und den Status des 18-Uhr-Weckers. Nach jeder bestätigten Rückkehr zum Zifferblatt folgen mindestens 90 Sekunden Ruhe. Die HCI-Auswertung zählt 42.7 für Menüwege und Ruhephasen getrennt und exportiert ck.csv. Die Meldung allein belegt keine Alarmänderung.
