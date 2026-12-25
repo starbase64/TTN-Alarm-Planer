@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.59
+
+- Neuer Test DF für den 18-Uhr-Wecker. Er sendet nach Bestätigung einmal AUS über FIT 41 und beantwortet die zugehörige Transfermeldung 43.5 mit 43.21.
+- Der Bericht unterscheidet fehlende Statusfelder von expliziten Nullwerten und protokolliert die Bestätigung der Antwort separat.
+- Auch bei unklarer Statusmeldung folgen 90 Sekunden Beobachtung, Rücklesen und manuelle Kontrolle. Erst am Wecker prüfen, ob er tatsächlich ausgeschaltet wurde und intelligentes Wecken erhalten blieb.
+- Nur einen entbehrlichen Testwecker verwenden. Die App wiederholt den Versand nicht automatisch. DD bleibt zum Vergleich verfügbar, DE liest ausschließlich.
+
 ## 0.6.58
 
 - DE liest die Menüstruktur und die Werte der Seiten 2214, 68 und 36357. Der Test ändert keine Wecker und wartet pro Antwort bis zu 30 Sekunden.
