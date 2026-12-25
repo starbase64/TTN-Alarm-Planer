@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.51
+
+- CL beobachtet die Uhr in Ruhe. CM prüft das Steuerungsmenü, CN den Status des 18-Uhr-Weckers ohne Umschalten. Die fünf Minuten beginnen bei CL sofort, bei CM und CN bei der bestätigten Rückkehr zum Zifferblatt.
+- Die Auswertung trennt Menüzeit, fünf Minuten Ruhe und spätere Ereignisse. Sie zählt 11.18, 11.19, zugehörige Antwortpaare und 42.7.
+- CO ermöglicht einen freien Versuch mit manuellem Start und Ende sowie optionalen nummerierten Zeitmarken. Die Bluetooth-Auswertung benötigt den Android-Fehlerbericht. Bei langen Versuchen kann der Anfang des HCI-Protokolls fehlen.
+- Leerzeichen und Leerzeilen in gespeicherten Zeitmarken blockieren den Abschluss und die Update-Prüfung nicht mehr.
+
 ## 0.6.50
 
 - Bei blockiertem CK-Versuch lassen sich die vorhandenen Zeitmarken und Telefonereignisse direkt aus der Fehlermeldung in TTN_Apps sichern. Die Sicherung ist als ungeprüft gekennzeichnet.
