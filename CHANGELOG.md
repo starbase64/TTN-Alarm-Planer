@@ -2,6 +2,14 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.64 · Build 116
+
+- DL · Funktionsscanner unter Garmin. Der Scanner fragt Startdaten, Menüstruktur und Werte ab. Er folgt internen Menüverweisen ab dem Hauptmenü. Schreibbefehle und Aktionen sind für DL gesperrt.
+- USB trennen, Garmin Connect schließen, Uhr am Zifferblatt lassen. TTN sichtbar lassen und die Uhr in Reichweite halten. Der voreingestellte Abstand beträgt 700 ms. Die Gesamtzahl wächst beim Entdecken neuer Menüs.
+- Pausieren und mit derselben Uhr fortsetzen. Nach einem Verbindungsabbruch erneut „DL · Fortsetzen“ wählen. Abgeschlossene Seiten bleiben lokal gespeichert. Grenze pro Durchlauf 2 Stunden und maximal 4.096 verschiedene Menükennungen. Ein neuer Scan beginnt nach dem Zurücksetzen.
+- Mit „DL · ZIP exportieren“ einen vollständigen oder bisherigen Stand in TTN_Apps speichern. Die ZIP enthält Funktionen.csv, Katalog.json und Hinweise.txt. Persönliche Informationen können enthalten sein. Nur vertraulich weitergeben.
+- Bedienelemente sind Hinweise auf mögliche Änderungen. DL prüft keine Schreibbarkeit. Versteckte, externe, kontextabhängige oder nur direkt an der Uhr erreichbare Menüs können fehlen. Die vorherigen Tests bleiben separat verfügbar.
+
 ## 0.6.63 · Build 115
 
 - DK vergleicht Schlafzeiten aus FIT 2 mit ausgehenden FIT-41-Übertragungen. DK ändert selbst keine Uhrzeiten. Die bisherigen Versuche einschließlich der Schreibtests bleiben getrennt verfügbar.
