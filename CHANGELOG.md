@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.55
+
+- CV prüft den neuen Menüpfad Schritt für Schritt und fragt am Ziel die Werte ab.
+- CW durchsucht interne Menüs mit bis zu 160 Abfragen und listet offene Ziele in der Diagnose-ZIP auf.
+- CX vergleicht den Abruf von Menü und Werten für Zeit und Wecker. Ein Fragezeichen kennzeichnet eine unsichere Zuordnung.
+- Alle drei Versuche lesen ausschließlich Daten und ändern keine Weckereinstellungen.
+
 ## 0.6.54
 
 - CT fragt die Weckerwerte auch dann ab, wenn die Uhr keine eindeutige Menüstruktur liefert. Die App kennzeichnet unbestätigte Statusmeldungen mit einem Fragezeichen.
