@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.58
+
+- DE liest die Menüstruktur und die Werte der Seiten 2214, 68 und 36357. Der Test ändert keine Wecker und wartet pro Antwort bis zu 30 Sekunden.
+- Der Diagnosebericht erfasst Antwortzeiten, Feldnummern und Hinweise auf 18 Uhr. Ein Fragezeichen kennzeichnet eine unsichere Zuordnung.
+- Enthält den experimentellen Test DD aus der privaten Zwischenversion 0.6.57. DD sendet nach Bestätigung einmal AUS für den 18-Uhr-Wecker über FIT 41. Nur mit einem entbehrlichen Testwecker verwenden und danach alle Wecker prüfen.
+- Der GitHub-Updatekanal bietet Build 110 für Build 108 und 109 an.
+
 ## 0.6.56
 
 - CY bis DC vergleichen die gespeicherten Weckereinstellungen mit der Anzeige auf der Uhr. CY lässt die Uhr fünf Minuten ruhen. CZ und DA lesen das Zeitmenü oder dessen Werte. DB und DC prüfen den Einfluss des Steuerungsmenüs und einer manuellen Synchronisierung.
