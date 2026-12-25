@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.54
+
+- CT fragt die Weckerwerte auch dann ab, wenn die Uhr keine eindeutige Menüstruktur liefert. Die App kennzeichnet unbestätigte Statusmeldungen mit einem Fragezeichen.
+- CT liest zum Vergleich das Hauptmenü und prüft bis zu acht Menüseiten auf interne Verweise zum Weckermenü. Die Diagnose enthält jetzt responses.csv und links.csv.
+- CT ändert keine Wecker. Eine Statusmeldung allein schaltet CU nicht frei.
+
 ## 0.6.53
 
 - CS prüft die Verbindung und liest Startdaten. CT liest das Weckermenü und die verfügbaren Schalter. Beide Tests lassen die Weckereinstellungen unverändert.
