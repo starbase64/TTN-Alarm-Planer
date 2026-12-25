@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.53
+
+- CS prüft die Verbindung und liest Startdaten. CT liest das Weckermenü und die verfügbaren Schalter. Beide Tests lassen die Weckereinstellungen unverändert.
+- CU bietet eine einmalige Änderung des 18-Uhr-Weckers an, wenn CT einen eindeutigen Schalter erkannt hat. Vor der Änderung werden Uhr, Schalter und Ausgangszustand erneut geprüft.
+- Nach erfolgreicher Antwort wartet CU 90 Sekunden und versucht, den Zustand erneut zu lesen. Nur mit einem entbehrlichen Wecker testen und anschließend auf der Uhr prüfen. Keine automatische Rückstellung.
+- Die neuen Tests speichern eigene Diagnose-ZIPs in TTN_Apps.
+
 ## 0.6.52
 
 - CP prüft die Änderung der Akkuwarnung von zwei Tagen auf einen Tag. CQ trennt DND ein und aus. CR prüft die Uhrzeitsynchronisierung über das Smartphone.
