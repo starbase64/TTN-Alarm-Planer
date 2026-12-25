@@ -2,6 +2,12 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.48
+
+CK führt ohne Umschalten durch Steuerungsmenü, Alarmübersicht und den Status des 18-Uhr-Weckers. Nach jeder bestätigten Rückkehr zum Zifferblatt folgen mindestens 90 Sekunden Ruhe. Die HCI-Auswertung zählt 42.7 für Menüwege und Ruhephasen getrennt und exportiert ck.csv. Die Meldung allein belegt keine Alarmänderung.
+
+Enthält auch die Diagnosefunktionen der privaten Testversion 0.6.47 für FIT 2 und 41, den Import des TTN-Uhrenprotokolls und die gemeinsame Zeitleiste.
+
 ## 0.6.46
 
 CD und CE setzen den 18-Uhr-Wecker auf AUS und EIN. CF setzt ihn auf AUS und sendet nach bestätigter Übertragung einmal 47.3. Das kann Wellness-Dateien abschließen. Nur einen entbehrlichen Wecker verwenden. Alle vier Schalter und Smart Wake prüfen.
