@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.52
+
+- CP prüft die Änderung der Akkuwarnung von zwei Tagen auf einen Tag. CQ trennt DND ein und aus. CR prüft die Uhrzeitsynchronisierung über das Smartphone.
+- 90 Sekunden Ruhe vor der ersten Aktion und fünf Minuten nach jeder Rückkehr zum Zifferblatt. Die Auswertung trennt Aktionen, Ruhephasen und zusätzliche Wartezeit.
+- Verschachtelte Dateimeldungen wie FIT_TYPE_35 werden erkannt und über die Dateikennung innerhalb derselben Sitzung zugeordnet.
+- Beim erneuten Speichern einer unveränderten Diagnose verwendet die App die letzte noch vorhandene ZIP in TTN_Apps.
+
 ## 0.6.51
 
 - CL beobachtet die Uhr in Ruhe. CM prüft das Steuerungsmenü, CN den Status des 18-Uhr-Weckers ohne Umschalten. Die fünf Minuten beginnen bei CL sofort, bei CM und CN bei der bestätigten Rückkehr zum Zifferblatt.
