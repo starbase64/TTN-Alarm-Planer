@@ -2,6 +2,13 @@
 
 Die dokumentierten Bluetooth-Tests sind experimentell. Ein erfolgreich abgeschlossener Test bestätigt noch keine dauerhafte Änderung auf der Uhr.
 
+## 0.6.60
+
+- DG steht im Garmin-Reiter ganz oben. Die bisherigen Tests lassen sich ausklappen.
+- DG versucht nach Bestätigung, den 18-Uhr-Wecker auszuschalten. Nur mit einem entbehrlichen Testwecker verwenden und den Zustand anschließend direkt auf der Uhr prüfen.
+- Der FIT-41-Transfer nutzt das von der Uhr gemeldete zlib-Fenster. Vor dem Senden prüft die App den komprimierten Inhalt durch erneutes Entpacken.
+- Die Diagnose unterscheidet bei 43.5 zwischen einem fehlenden Fehlergrund und dem ausdrücklich gemeldeten Fehlerwert 0. Das Verhalten auf der Uhr ist noch experimentell.
+
 ## 0.6.59
 
 - Neuer Test DF für den 18-Uhr-Wecker. Er sendet nach Bestätigung einmal AUS über FIT 41 und beantwortet die zugehörige Transfermeldung 43.5 mit 43.21.
